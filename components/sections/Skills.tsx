@@ -23,7 +23,6 @@ export function Skills() {
             <span>and where.</span>
           </>
         }
-        description="Only tools that appear in the projects above or on my CV."
       />
       <div className="toolkit-grid">
         {SKILL_CATEGORIES.map((category, index) => {

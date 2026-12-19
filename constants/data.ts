@@ -211,7 +211,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     url: "https://www.linkedin.com/company/verge-systems/",
   },
   {
-    role: "Intern",
+    role: "IT Intern",
     company: "Sui Southern Gas Company (SSGC)",
     location: "Hyderabad",
     period: "Jun – Jul 2026",

@@ -11,9 +11,6 @@ export function Hero() {
     <section id="home" className="dev-hero section-shell">
       <div className="hero-copy">
         <Reveal distance={16}>
-          <span className="availability">
-            <span /> Open to internships & collaborations
-          </span>
           <p className="hero-intro">Hey, I’m Hasnain Aziz.</p>
           <h1>
             Thoughtful code.

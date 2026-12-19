@@ -126,18 +126,6 @@ button:active {
   background: radial-gradient(ellipse, #36533d24, transparent 70%);
   pointer-events: none;
 }
-.availability {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 11px;
-  color: var(--accent);
-  border: 1px solid #b7eda825;
-  background: #b7eda807;
-  padding: 8px 12px;
-  border-radius: 30px;
-}
-.availability > span,
 .portrait-bottom i {
   width: 5px;
   height: 5px;
@@ -147,7 +135,7 @@ button:active {
   box-shadow: 0 0 10px #b7eda84d;
 }
 .hero-intro {
-  margin-top: 28px;
+  margin-top: 0;
   font-size: 18px;
   color: #c9d1cb;
   letter-spacing: -0.02em;

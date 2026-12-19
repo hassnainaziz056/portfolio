@@ -15,7 +15,7 @@ import {
 export const SITE_CONFIG = {
   name: "Hasnain Aziz",
   initials: "HA",
-  url: "https://portfolio-henna-three-xzxqga8uqx.vercel.app",
+  url: "https://hasnainaziz-portfolio.vercel.app",
   role: "Full Stack & AI Developer",
   description:
     "Portfolio of Hasnain Aziz — Computer Science student at FAST National University, full stack developer, and AI developer building beautiful digital experiences, modern web applications, and intelligent AI-powered products.",

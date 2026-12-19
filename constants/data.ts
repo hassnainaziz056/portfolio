@@ -18,7 +18,7 @@ export const SITE_CONFIG = {
   url: "https://hasnainaziz-portfolio.vercel.app",
   role: "Full Stack & AI Developer",
   description:
-    "Portfolio of Hasnain Aziz — Computer Science student at FAST National University, full stack developer, and AI developer building beautiful digital experiences, modern web applications, and intelligent AI-powered products.",
+    "Hasnain Aziz, a final-year BS Computer Science student at FAST NUCES Karachi. Projects in AI systems, developer tools, recommender systems and parallel computing, including MEM-OS, shared memory for AI coding assistants.",
   email: "hassnainaziz0315@gmail.com",
   githubUrl: "https://github.com/hassnainaziz056",
   linkedinUrl: "https://www.linkedin.com/in/hassnain-aziz-1a1925286/",
@@ -43,31 +43,6 @@ export const NAV_LINKS: NavLink[] = [
   { label: "Contact", href: "#contact" },
 ];
 
-export const HERO_TITLES = [
-  "Computer Science Student",
-  "Full Stack Developer",
-  "AI Developer",
-] as const;
-
-export const HERO_INTRO =
-  "I build beautiful digital experiences, modern web applications, and intelligent AI-powered products.";
-
-export const ABOUT = {
-  paragraphs: [
-    "I'm Hasnain Aziz, a passionate Computer Science student at FAST National University with an obsession for building products that feel effortless. My work lives at the intersection of full-stack development, artificial intelligence, and thoughtful UI/UX design.",
-    "Curiosity drives everything I do. Whether I'm architecting a web application end to end, experimenting with large language models, or refining a micro-interaction until it feels just right, I approach every problem as a chance to learn something new and ship something better.",
-    "I believe great software is equal parts engineering and empathy — solving real problems for real people while sweating the details that make an experience memorable. I'm continuously learning, continuously building, and always looking for the next hard problem.",
-  ],
-  education: {
-    degree: "Bachelor of Science in Computer Science",
-    institution: "FAST National University",
-    period: "2023 – 2027",
-  },
-  location: "Karachi, Pakistan",
-  imageSrc: "/images/profile.jpg",
-  imageFallback: "/images/profile-placeholder.svg",
-} as const;
-
 export interface SkillCategory {
   title: string;
   icon: LucideIcon;
@@ -80,39 +55,39 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     title: "Frontend",
     icon: Braces,
     accent: "#6EE7FF",
-    skills: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Tailwind",
-      "JavaScript",
-      "HTML",
-      "CSS",
-    ],
+    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "HTML", "CSS"],
   },
   {
     title: "Backend",
     icon: Server,
     accent: "#A855F7",
-    skills: ["Node.js", "Express", "Python", "Flask", "Java"],
+    skills: ["Python", "FastAPI", "Flask", "Django", "Node.js", "REST APIs", "SQLAlchemy"],
   },
   {
     title: "Databases",
     icon: Database,
     accent: "#3B82F6",
-    skills: ["MySQL", "MongoDB", "Firebase"],
+    skills: ["MySQL", "PostgreSQL", "SQLite", "Schema design", "3NF normalisation"],
   },
   {
-    title: "Tools",
+    title: "Systems & tools",
     icon: Wrench,
     accent: "#34D399",
-    skills: ["Git", "GitHub", "VS Code", "Figma", "Vercel"],
+    skills: ["C", "C++17", "OpenMP", "POSIX threads", "Git", "Linux", "Vercel"],
   },
   {
     title: "AI",
     icon: Brain,
     accent: "#F472B6",
-    skills: ["Machine Learning", "LLMs", "Prompt Engineering", "OpenAI APIs"],
+    skills: [
+      "Retrieval (RAG)",
+      "sentence-transformers",
+      "ChromaDB",
+      "FAISS",
+      "Hugging Face Transformers",
+      "scikit-learn",
+      "MCP",
+    ],
   },
 ];
 
@@ -133,14 +108,15 @@ export const PROJECTS: Project[] = [
   {
     title: "SehatAI",
     description:
-      "A patient-facing medical assistant that answers health questions from a curated knowledge base instead of letting a small language model improvise. Emergencies are caught before the model runs and get a fixed response that always includes the 1122 number.",
+      "A health assistant for rural patients. Answers come from 13 curated medical documents and the patient's own history, and a small model (Qwen2.5-0.5B) only writes the reply once three checks have passed. Emergency symptoms skip the model entirely and get a fixed response with the 1122 number.",
     tech: [
       "Python",
       "FastAPI",
       "Qwen2.5-0.5B",
       "ChromaDB",
-      "Sentence Transformers",
+      "sentence-transformers",
       "SQLAlchemy",
+      "SQLite",
       "JWT",
     ],
     githubUrl: "https://github.com/hassnainaziz056/SehatAI",
@@ -148,29 +124,29 @@ export const PROJECTS: Project[] = [
   {
     title: "MEM-OS",
     description:
-      "Persistent project memory shared across AI coding assistants. Decisions, failed attempts and open tasks saved in Claude Code are picked up by Cursor, Copilot, Antigravity, Kilo Code or OpenCode, so work continues when one free allowance runs out.",
-    tech: ["Python", "MCP", "FastAPI", "SQLite", "FAISS", "Sentence Transformers", "GitPython"],
+      "My final-year project. A local memory layer that AI coding assistants share through an MCP server: decisions, failed attempts and open tasks saved from Claude Code are there when the same project is opened in Cursor, Copilot, Antigravity, Kilo Code or OpenCode. Everything stays in one SQLite file inside the project.",
+    tech: ["Python", "MCP", "FastAPI", "SQLite", "sentence-transformers", "FAISS", "watchdog", "GitPython"],
     githubUrl: "https://github.com/hassnainaziz056/mem-os",
   },
   {
     title: "Explainable Hybrid Recommender",
     description:
-      "A recommender for Food.com recipes and MovieLens 100K that blends k-NN collaborative filtering with TF-IDF content matching, weights the two per user, and explains every recommendation in plain English.",
+      "Recipe and movie recommendations (Food.com, MovieLens 100K) from k-NN collaborative filtering and TF-IDF content matching, mixed with a per-user weight. Every suggestion comes with a plain-English reason, and the write-up reports where the hybrid lost to simpler baselines.",
     tech: ["Python", "pandas", "scikit-learn", "Streamlit", "k-NN CF", "TF-IDF"],
     githubUrl: "https://github.com/hassnainaziz056/explainable-hybrid-recommender",
   },
   {
     title: "Parallel Image Processing Studio",
     description:
-      "A desktop app that runs eight image filters in a C++17 engine, sequentially and with OpenMP, then measures, verifies and explains the speedup with thread-scaling benchmarks, scheduling comparisons and Amdahl's-law fits.",
-    tech: ["C++17", "OpenMP", "Python", "Tkinter", "ctypes", "Matplotlib"],
+      "Eight image filters in C++17, each with a sequential and an OpenMP version that produce bit-identical output. A Tkinter app benchmarks them across thread counts, image sizes and OpenMP schedules, and fits Amdahl's law to the measured speedups.",
+    tech: ["C++17", "OpenMP", "Python", "Tkinter", "ctypes", "Matplotlib", "pytest"],
     githubUrl: "https://github.com/hassnainaziz056/PDC_Image_Processing",
   },
   {
     title: "Campus AI",
     kind: "WEB APP",
     description:
-      "A student management system with an AI assistant built on Google's Gemini API, deployed as a React single-page app on Vercel.",
+      "A student management app with an assistant built on Google's Gemini API. React single-page app, deployed on Vercel.",
     tech: ["React", "TypeScript", "Vite", "Gemini API", "Tailwind"],
     liveUrl: "https://campus-ai-flax.vercel.app",
     githubUrl: "https://github.com/hassnainaziz056/campus_ai",
@@ -208,6 +184,8 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "AI Intern",
     company: "Verge Systems Ltd",
     period: "Jul – Aug 2026",
+    description:
+      "Worked on SehatAI, a healthcare assistant (see Selected work): backend features and AI/API integration in Python, with REST APIs and Git/GitHub in a team.",
     url: "https://www.linkedin.com/company/verge-systems/",
   },
   {
@@ -215,68 +193,17 @@ export const EXPERIENCE: ExperienceItem[] = [
     company: "Sui Southern Gas Company (SSGC)",
     location: "Hyderabad",
     period: "Jun – Jul 2026",
+    description:
+      "Hands-on exposure to IT operations and corporate workflows at a large public-sector utility.",
     url: "https://www.linkedin.com/company/sui-southern-gas-company-limited/",
   },
 ];
 
 export const EDUCATION = {
-  institution: "FAST National University",
-  degree: "Bachelor of Science in Computer Science",
+  institution: "FAST NUCES, Karachi",
+  degree: "BS Computer Science",
   period: "2023 – 2027",
-  achievements: [
-    "Dean's List honoree for academic excellence",
-    "Core member of the university programming society",
-    "Finalist in multiple inter-university hackathons",
-  ],
 } as const;
-
-export interface Stat {
-  value: number;
-  suffix: string;
-  label: string;
-}
-
-export const STATS: Stat[] = [
-  { value: 10, suffix: "+", label: "Projects" },
-  { value: 5, suffix: "+", label: "Technologies" },
-  { value: 1000, suffix: "+", label: "Hours Coding" },
-  { value: 3, suffix: "+", label: "Hackathons" },
-];
-
-export interface Testimonial {
-  name: string;
-  role: string;
-  quote: string;
-  initials: string;
-  accent: string;
-}
-
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    name: "Sarah Ahmed",
-    role: "Product Manager, ABC Technologies",
-    quote:
-      "Hasnain has a rare combination of engineering rigor and design taste. Every feature he touched shipped faster and felt noticeably more polished.",
-    initials: "SA",
-    accent: "#6EE7FF",
-  },
-  {
-    name: "Daniyal Khan",
-    role: "Founder, XYZ Studio",
-    quote:
-      "He took vague creative briefs and turned them into interfaces our clients loved. Reliable, curious, and genuinely fun to build with.",
-    initials: "DK",
-    accent: "#A855F7",
-  },
-  {
-    name: "Maria Siddiqui",
-    role: "Teaching Assistant, FAST University",
-    quote:
-      "One of the most driven students I've worked with. He doesn't just complete projects — he studies why things work and makes them better.",
-    initials: "MS",
-    accent: "#3B82F6",
-  },
-];
 
 export interface SocialLink {
   label: string;

@@ -13,10 +13,9 @@ export function Experience() {
         label="EXPERIENCE"
         title={
           <>
-            Learning on <span>real teams.</span>
+            Work <span>experience.</span>
           </>
         }
-        description="Internships where I've put what I learn at university to work."
       />
       <ol className="experience-list">
         {EXPERIENCE.map((item) => (

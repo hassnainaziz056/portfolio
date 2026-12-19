@@ -12,29 +12,30 @@ export function About() {
         label="A LITTLE ABOUT ME"
         title={
           <>
-            A developer’s mindset.
+            What I study,
             <br />
-            <span>A human perspective.</span>
+            <span>and what I build.</span>
           </>
         }
       />
       <div className="about-grid">
         <Reveal className="about-story">
           <p className="about-lead">
-            I’m Hasnain, a Computer Science student who cares as much about{" "}
-            <strong>how things feel</strong> as how they work.
+            I’m Hasnain, in my final year of Computer Science at FAST NUCES,
+            and most interested in <strong>what happens underneath</strong> an
+            application.
           </p>
           <p>
-            At FAST National University, I’m building a foundation in computer
-            science while exploring full-stack development, artificial
-            intelligence, and UI/UX. I enjoy breaking complex problems into
-            smaller, testable pieces—and connecting them into something people
-            can actually use.
+            My recent work is on AI systems and the tooling around them:
+            retrieval and safety checks in SehatAI, and a shared memory for
+            coding assistants in MEM-OS. Courses in operating systems and
+            parallel computing pulled me towards threads, scheduling and
+            measuring performance.
           </p>
           <p>
-            I’m looking for opportunities to learn from thoughtful engineering
-            teams, contribute to meaningful products, and become a better
-            builder with every iteration.
+            I like to get a simple version working first, then measure it. When
+            a result is worse than expected, like the adaptive weighting in our
+            recommender, I&rsquo;d rather report it than leave it out.
           </p>
           <a
             className="action-secondary"
@@ -46,7 +47,7 @@ export function About() {
           </a>
           <div className="about-values">
             <span>
-              <Braces size={17} /> Engineering with empathy
+              <Braces size={17} /> Python, TypeScript, C++
             </span>
             <span>
               <MapPin size={17} /> Karachi, Pakistan
@@ -64,26 +65,28 @@ export function About() {
               2023 <span>────────</span> 2027
             </span>
             <span className="subtle-note">
-              A foundation for a lifetime of building.
+              Coursework: data structures and algorithms, operating systems,
+              databases, networks, AI, software engineering.
             </span>
           </div>
           <div className="experience-block">
-            <span className="eyebrow">NEXT STEPS</span>
-            <h4>Ready for the next challenge.</h4>
+            <span className="eyebrow">FINAL-YEAR PROJECT</span>
+            <h4>MEM-OS, team of three.</h4>
             <p>
-              Interested in software engineering internships and collaborative
-              projects across web development and AI.
+              I built the MCP server, REST API, shared write path, secret
+              filter, handoff builder, assistant integrations and Obsidian
+              export.
             </p>
           </div>
         </Reveal>
       </div>
       <div className="principle-row">
         <span>HOW I APPROACH THE WORK</span>
-        <p>Understand the problem.</p>
+        <p>Get it working.</p>
         <i />
-        <p>Build with intention.</p>
+        <p>Measure it.</p>
         <i />
-        <p>Refine the details.</p>
+        <p>Report what you find.</p>
       </div>
     </section>
   );

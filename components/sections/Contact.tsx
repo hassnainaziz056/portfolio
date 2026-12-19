@@ -80,20 +80,20 @@ export function Contact() {
         <div>
           <span className="eyebrow">05 / WHAT’S NEXT?</span>
           <h2>
-            Good things start
+            Get in touch
             <br />
-            with a <span>conversation.</span>
+            by <span>email.</span>
           </h2>
           <p>
-            Have an interesting problem, an internship opportunity,
-            <br className="desktop-break" /> or an idea worth exploring? Let’s
-            connect.
+            For roles, internships or questions about a project,
+            <br className="desktop-break" /> email is the quickest way to reach
+            me.
           </p>
           <a
             className="action-primary"
             href={`mailto:${SITE_CONFIG.email}`}
           >
-            Say hello <ArrowUpRight size={19} />
+            Email me <ArrowUpRight size={19} />
           </a>
         </div>
         <div className="contact-orbit" aria-hidden="true">
@@ -149,8 +149,7 @@ export function Contact() {
         </button>
       </div>
       <p className="footer-note">
-        Designed with intention. Built with curiosity. · Some external links
-        are still placeholders.
+        Built with Next.js, Tailwind CSS and Framer Motion.
       </p>
     </section>
   );

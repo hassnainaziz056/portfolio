@@ -151,6 +151,36 @@ button:active {
 .dev-hero h1 > span {
   color: var(--accent);
 }
+/* Typewriter heading: hidden copies of every phrase share one grid cell, so the
+   heading is as tall as the longest phrase; the live copy types in the same cell. */
+.dev-hero h1.typewriter {
+  display: grid;
+}
+.dev-hero h1 > .tw-ghost,
+.dev-hero h1 > .tw-live {
+  grid-area: 1 / 1;
+  color: inherit;
+}
+.tw-ghost {
+  visibility: hidden;
+}
+.dev-hero h1 .tw-accent {
+  color: var(--accent);
+}
+.tw-caret {
+  display: inline-block;
+  width: 0.06em;
+  height: 0.82em;
+  margin-left: 0.06em;
+  vertical-align: -0.04em;
+  background: var(--accent);
+  animation: tw-blink 1s steps(1) infinite;
+}
+@keyframes tw-blink {
+  50% {
+    opacity: 0;
+  }
+}
 .hero-description {
   color: var(--muted);
   font-size: 14px;

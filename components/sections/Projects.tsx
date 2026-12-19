@@ -30,10 +30,9 @@ export function Projects() {
         label="SELECTED WORK"
         title={
           <>
-            Ideas into <span>interfaces.</span>
+            Things I&rsquo;ve <span>built.</span>
           </>
         }
-        description="Things I've built, the problems behind them, and the engineering decisions that matter."
       />
       <div className="project-toolbar">
         <div className="filter-list" aria-label="Filter projects">
@@ -56,12 +55,11 @@ export function Projects() {
           const project = PROJECTS.find((p) => p.title === item.project);
           if (!project) return null;
           const expanded = openCase === item.id;
-          const built = item.status === "built";
           return (
             <article className="work-card" key={item.id}>
               <div className={`work-preview preview-${item.id}`}>
                 <div className="preview-caption">
-                  <span>{item.name}®</span>
+                  <span>{item.name}</span>
                   <span>{item.caption}</span>
                 </div>
                 <ProjectPreview index={item.preview} />
@@ -71,12 +69,7 @@ export function Projects() {
                 <h3>{project.title}</h3>
                 <p className="work-subtitle">{item.subtitle}</p>
                 <p>{project.description}</p>
-                <ul
-                  className="tech-pills"
-                  aria-label={
-                    built ? "Technology stack" : "Proposed technology stack"
-                  }
-                >
+                <ul className="tech-pills" aria-label="Technology stack">
                   {project.tech.map((tech) => (
                     <li key={tech}>{tech}</li>
                   ))}
@@ -87,11 +80,7 @@ export function Projects() {
                     aria-controls={`case-${item.id}`}
                     onClick={() => setOpenCase(expanded ? null : item.id)}
                   >
-                    {expanded
-                      ? "Close breakdown"
-                      : built
-                        ? "Read the breakdown"
-                        : "Explore the concept"}
+                    {expanded ? "Close breakdown" : "Read the breakdown"}
                     <Plus size={17} className={expanded ? "rotate-45" : ""} />
                   </button>
                   {project.githubUrl && (
@@ -99,7 +88,7 @@ export function Projects() {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={`GitHub for ${project.title}${built ? "" : " (placeholder)"}`}
+                      aria-label={`${project.title} on GitHub`}
                     >
                       <Github size={18} />
                     </a>
@@ -109,7 +98,7 @@ export function Projects() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={`Live demo of ${project.title}${built ? "" : " (placeholder)"}`}
+                      aria-label={`Live demo of ${project.title}`}
                     >
                       <ArrowUpRight size={19} />
                     </a>
@@ -126,15 +115,11 @@ export function Projects() {
                   <p>{item.problem}</p>
                 </div>
                 <div>
-                  <span className="eyebrow">
-                    {built ? "WHAT I BUILT" : "PROPOSED APPROACH"}
-                  </span>
+                  <span className="eyebrow">HOW IT WORKS</span>
                   <p>{item.approach}</p>
                 </div>
                 <div>
-                  <span className="eyebrow">
-                    {built ? "ENGINEERING DECISIONS" : "ENGINEERING CONSIDERATIONS"}
-                  </span>
+                  <span className="eyebrow">ENGINEERING DECISIONS</span>
                   <ul>
                     {item.decisions.map((decision) => (
                       <li key={decision}>{decision}</li>
@@ -142,9 +127,7 @@ export function Projects() {
                   </ul>
                 </div>
                 <div>
-                  <span className="eyebrow">
-                    {built ? "HOW IT WAS VERIFIED" : "WHAT COMES NEXT"}
-                  </span>
+                  <span className="eyebrow">RESULTS AND TESTING</span>
                   <p>{item.validation}</p>
                 </div>
               </div>

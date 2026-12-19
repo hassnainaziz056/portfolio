@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ArrowDown, ArrowUpRight, Code2, Github, MapPin } from "lucide-react";
 import { TiltCard } from "@/components/ui/TiltCard";
 import { Reveal } from "@/components/ui/Reveal";
+import { TypewriterHeading } from "@/components/ui/TypewriterHeading";
 import { SITE_CONFIG } from "@/constants/data";
 
 export function Hero() {
@@ -12,17 +13,11 @@ export function Hero() {
       <div className="hero-copy">
         <Reveal distance={16}>
           <p className="hero-intro">Hey, I’m Hasnain Aziz.</p>
-          <h1>
-            Thoughtful code.
-            <br />
-            <span>Meaningful</span>
-            <br />
-            impact.
-          </h1>
+          <TypewriterHeading />
           <p className="hero-description">
-            Full-stack developer. AI developer. CS student at FAST.
-            <br className="desktop-break" /> I turn complex ideas into simple,
-            useful digital experiences.
+            Final year of BS Computer Science at FAST NUCES Karachi.
+            <br className="desktop-break" /> I build web apps, AI systems and
+            tools for developers.
           </p>
           <div className="action-row">
             <a className="action-primary" href="#projects">
@@ -39,14 +34,14 @@ export function Hero() {
           </div>
           <div className="hero-location">
             <span className="location-place"><MapPin size={14} /> Karachi, Pakistan</span>
-            <span className="location-context">Building with a global mindset</span>
+            <span className="location-context">Class of 2027</span>
           </div>
         </Reveal>
       </div>
       <Reveal className="hero-visual" delay={0.1}>
         <TiltCard maxTilt={5} className="portrait-card">
           <div className="portrait-top">
-            <span>THE HUMAN BEHIND THE CODE</span>
+            <span>FAST NUCES · BS COMPUTER SCIENCE</span>
             <Code2 size={18} />
           </div>
           <div className="portrait-frame">
@@ -66,21 +61,18 @@ export function Hero() {
           </div>
           <div className="portrait-bottom">
             <span>
-              <i /> Always learning. Always building.
+              <i /> Working on MEM-OS
             </span>
             <span>HA / 01</span>
           </div>
         </TiltCard>
-        <p className="avatar-note">
-          Hasnain Aziz · Developer & CS student
-        </p>
       </Reveal>
       <div className="hero-foot">
         <a href="#projects">
           <ArrowDown size={16} /> SCROLL TO EXPLORE
         </a>
         <span>
-          REACT <i /> NEXT.JS <i /> TYPESCRIPT <i /> PYTHON
+          PYTHON <i /> FASTAPI <i /> REACT <i /> C++
         </span>
         <a href={SITE_CONFIG.githubUrl} target="_blank" rel="noreferrer">
           <Github size={17} /> GitHub <ArrowUpRight size={14} />

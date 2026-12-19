@@ -20,7 +20,7 @@ export function ProjectPreview({ index }: { index: number }) {
           <small className="mt-auto">PATIENT PROFILE</small>
         </aside>
         <div className="sehat-main">
-          <span className="mock-label">SEHATAI / YOUR HEALTH ASSISTANT</span>
+          <span className="mock-label">SEHATAI / EXAMPLE CHAT</span>
           <div className="sehat-bubble is-user">
             I feel tired and thirsty all the time.
           </div>
@@ -28,7 +28,7 @@ export function ProjectPreview({ index }: { index: number }) {
             Constant thirst and tiredness can be signs of high blood sugar.
             Have you also noticed frequent urination?
             <span className="sehat-source">
-              <BookOpen size={10} /> diabetes.txt · matched
+              <BookOpen size={10} /> knowledge base · matched
             </span>
           </div>
           <div className="sehat-alert">
@@ -88,7 +88,7 @@ export function ProjectPreview({ index }: { index: number }) {
       <div className="mock-app mock-rec" aria-hidden="true">
         <div className="rec-main">
           <div className="rec-head">
-            <span className="mock-label">TOP 3 FOR USER 2046 · ADAPTIVE HYBRID</span>
+            <span className="mock-label">EXAMPLE TOP 3 · ADAPTIVE HYBRID</span>
             <div className="rec-alpha">
               <span>CF 72%</span>
               <i>

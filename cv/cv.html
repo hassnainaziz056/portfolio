@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<!--
+  Source for public/Hasnain_Aziz_CV.pdf. Edit this file, then re-export:
+    npm run cv
+  (prints this page to PDF with headless Chrome; see scripts/build-cv.mjs)
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hasnain Aziz – CV</title>
+    <style>
+      @font-face {
+        font-family: "Inter";
+        src: url("../public/fonts/inter-latin.woff2") format("woff2");
+        font-weight: 100 900;
+        font-display: block;
+      }
+      @page {
+        size: A4;
+        margin: 0;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        background: #fff;
+      }
+      body {
+        font-family: "Inter", Arial, sans-serif;
+        color: #222;
+        font-size: 13.73px;
+        line-height: 18.2px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .page {
+        width: 210mm;
+        height: 297mm;
+        padding: 42px 53px 0;
+        overflow: hidden;
+      }
+      header h1 {
+        font-size: 30.66px;
+        line-height: 36px;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+        color: #111;
+      }
+      .headline {
+        margin-top: 2px;
+        font-size: 17.33px;
+        line-height: 24px;
+        font-weight: 600;
+        color: #222;
+      }
+      .contact {
+        margin-top: 2px;
+        font-size: 13.33px;
+        line-height: 20px;
+        color: #333;
+        white-space: pre;
+      }
+      section {
+        margin-top: 10px;
+      }
+      h2 {
+        font-size: 14px;
+        line-height: 18px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #111;
+        padding-bottom: 3px;
+        border-bottom: 1px solid #111;
+        margin-bottom: 3px;
+      }
+      .label {
+        font-weight: 600;
+      }
+      .skills p {
+        margin-bottom: 0.6px;
+      }
+      .entry + .entry {
+        margin-top: 3px;
+      }
+      .entry-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+        line-height: 19px;
+        padding-top: 1px;
+      }
+      .entry-head strong {
+        font-size: 14.4px;
+        font-weight: 700;
+        color: #111;
+      }
+      .entry-head span {
+        font-size: 13.06px;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      .entry-head span.muted,
+      .sub {
+        font-weight: 400;
+        color: #333;
+      }
+      .sub {
+        font-size: 13.06px;
+        line-height: 18px;
+        margin-top: -1px;
+      }
+      ul {
+        list-style: none;
+        margin-top: 1px;
+      }
+      li {
+        position: relative;
+        padding-left: 18.7px;
+      }
+      li::before {
+        content: "•";
+        position: absolute;
+        left: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>HASNAIN AZIZ</h1>
+        <p class="headline">
+          Software Engineer | Full Stack Developer | AI Developer
+        </p>
+        <p class="contact">hassnainaziz0315@gmail.com  |  03273848626  |  FAST NUCES, Karachi</p>
+      </header>
+
+      <section>
+        <h2>SUMMARY</h2>
+        <p>
+          Software Engineer, Full Stack Developer and AI Developer pursuing a
+          BS in Computer Science at FAST NUCES Karachi, with AI internship
+          experience and hands-on work in backend development, AI systems, and
+          full-stack applications. Skilled in Python, Flask, SQL, REST APIs,
+          and algorithmic problem solving, with strong foundations in Data
+          Structures, Operating Systems, DBMS, and Computer Networks.
+        </p>
+      </section>
+
+      <section class="skills">
+        <h2>TECHNICAL SKILLS</h2>
+        <p><span class="label">Languages:</span> Python, C, SQL, JavaScript</p>
+        <p><span class="label">Frameworks &amp; Libraries:</span> Flask, Django, Node.js</p>
+        <p><span class="label">Databases:</span> MySQL, PostgreSQL</p>
+        <p>
+          <span class="label">Core Areas:</span> Data Structures &amp;
+          Algorithms, AI Algorithms, Machine Learning, Backend Development,
+          Database Design, REST APIs, Optimization Techniques
+        </p>
+        <p>
+          <span class="label">Tools &amp; Platforms:</span> Git, GitHub, JSON,
+          Linux, API Integration, MCP (Model Context Protocol)
+        </p>
+        <p>
+          <span class="label">Concepts:</span> OOP, Multi-Agent Systems, 3NF
+          Normalization, Constraint Satisfaction, Search Algorithms, Predictive
+          Analytics
+        </p>
+      </section>
+
+      <section>
+        <h2>EXPERIENCE</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <strong>AI Intern — Verge Systems (Software House)</strong>
+            <span>Jul 2026 – Aug 2026</span>
+          </div>
+          <ul>
+            <li>
+              <span class="label">Sehat AI:</span> Contributed to an
+              AI-powered healthcare assistant that helps users access health
+              information and guidance.
+            </li>
+            <li>
+              Worked on backend features and AI/API integration using Python,
+              REST APIs, and Git/GitHub in a professional team.
+            </li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <strong>Intern — Sui Southern Gas Company (SSGC), Hyderabad</strong>
+            <span>Jun 2026 – Jul 2026</span>
+          </div>
+          <ul>
+            <li>
+              Gained hands-on exposure to IT operations and corporate workflows
+              in a large public-sector utility.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>PROJECTS</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <strong>MemOS — Persistent Memory System for AI Assistants</strong>
+            <span class="muted">Final Year Project, FAST NUCES Karachi</span>
+          </div>
+          <ul>
+            <li>
+              <span class="label">Overview:</span> Built a memory layer that
+              lets AI coding assistants share context and hand off work.
+            </li>
+            <li>
+              <span class="label">Memory Model:</span> Designed typed memories
+              (decisions, requirements, errors, state notes) with confidence
+              levels, a developer review queue, and supersede-based version
+              history.
+            </li>
+            <li>
+              <span class="label">Semantic Search:</span> Added
+              similarity-based retrieval and detection of outdated decisions.
+            </li>
+            <li>
+              <span class="label">Handoff &amp; Integration:</span> Generated
+              token-budgeted handoff briefs, tracked tasks and Git/file
+              development events, and exposed everything to assistants as an MCP
+              tool server.
+            </li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <strong>Luxury Car Showroom Management System</strong>
+            <span class="muted">FAST NUCES Karachi</span>
+          </div>
+          <ul>
+            <li>
+              <span class="label">Backend &amp; DB:</span> Developed a
+              full-stack web app using Python (Flask) and MySQL, implementing
+              3NF normalization and indexing for optimized query performance.
+            </li>
+            <li>
+              <span class="label">Key Features:</span> RESTful logic for
+              inventory filtering, test-drive scheduling, and an installment
+              calculator.
+            </li>
+            <li>
+              <span class="label">DevOps:</span> Managed version control with
+              Git/GitHub using a modular, reusable code structure.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>EDUCATION</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <strong>Bachelor of Science in Computer Science</strong>
+            <span>Aug 2023 – Present</span>
+          </div>
+          <p class="sub">FAST NUCES, Karachi</p>
+          <ul>
+            <li>
+              Relevant Coursework: Data Structures &amp; Algorithms, Operating
+              Systems, Database Management Systems, Computer Networks,
+              Artificial Intelligence, Software Engineering
+            </li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <strong>Intermediate (FBISE)</strong>
+            <span>Aug 2021 – Jul 2023</span>
+          </div>
+          <p class="sub">Cadet College Petaro  ·  Percentage: 82.1%</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>ADDITIONAL INFORMATION</h2>
+        <p><span class="label">Languages:</span> English, Urdu, Sindhi, Chinese</p>
+        <p>
+          <span class="label">Certifications &amp; Events:</span> Coursera API
+          Integration, PROCOM 2026, DEVDAY 2025, MILO Marathon 2025
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

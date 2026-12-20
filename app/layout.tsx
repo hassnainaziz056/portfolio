@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   description: SITE_CONFIG.description,
   keywords: [
-    "Hasnain Aziz",
+    "Hassnain Aziz",
     "Full Stack Developer",
     "Computer Science Student",
     "AI Developer",

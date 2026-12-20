@@ -1,4 +1,4 @@
-// Prints cv/cv.html to public/Hasnain_Aziz_CV.pdf with headless Chrome (or Edge).
+// Prints cv/cv.html to public/Hassnain_Aziz_CV.pdf with headless Chrome (or Edge).
 // Usage: npm run cv        (set CHROME_PATH to use a specific browser)
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, rmSync, statSync } from "node:fs";
@@ -8,7 +8,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const source = join(root, "cv", "cv.html");
-const output = join(root, "public", "Hasnain_Aziz_CV.pdf");
+const output = join(root, "public", "Hassnain_Aziz_CV.pdf");
 
 const candidates = [
   process.env.CHROME_PATH,

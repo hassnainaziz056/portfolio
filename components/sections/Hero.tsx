@@ -12,7 +12,7 @@ export function Hero() {
     <section id="home" className="dev-hero section-shell">
       <div className="hero-copy">
         <Reveal distance={16}>
-          <p className="hero-intro">Hey, I’m Hasnain Aziz.</p>
+          <p className="hero-intro">Hey, I’m Hassnain Aziz.</p>
           <TypewriterHeading />
           <p className="hero-description">
             Final year of BS Computer Science at FAST NUCES Karachi.
@@ -46,8 +46,8 @@ export function Hero() {
           </div>
           <div className="portrait-frame">
             <Image
-              src="/images/hasnain-avatar.webp"
-              alt="Hasnain Aziz wearing a white shirt"
+              src="/images/hassnain-avatar.webp"
+              alt="Hassnain Aziz wearing a white shirt"
               width={900}
               height={1200}
               priority
@@ -56,14 +56,8 @@ export function Hero() {
             <div className="portrait-fade" />
             <span className="portrait-coordinate">24.8607° N / 67.0011° E</span>
             <span className="portrait-name">
-              Hasnain<span>Aziz.</span>
+              Hassnain<span>Aziz.</span>
             </span>
-          </div>
-          <div className="portrait-bottom">
-            <span>
-              <i /> Working on MEM-OS
-            </span>
-            <span>HA / 01</span>
           </div>
         </TiltCard>
       </Reveal>

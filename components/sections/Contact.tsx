@@ -125,7 +125,7 @@ export function Contact() {
         </a>
       </div>
       <div className="footer-line">
-        <span>© {new Date().getFullYear()} Hasnain Aziz</span>
+        <span>© {new Date().getFullYear()} Hassnain Aziz</span>
         <div>
           {SOCIAL_LINKS.filter((item) =>
             ["Instagram", "Phone"].includes(item.label),

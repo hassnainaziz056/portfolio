@@ -33,7 +33,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     category: "AI",
     name: "SEHATAI",
     subtitle: "Answers grounded in retrieval, with safety checks before the model runs.",
-    scope: "Applied AI / AI internship, Verge Systems",
+    scope: "Applied AI",
     preview: 3,
     caption: "RAG + SAFETY LAYERS",
     problem:
@@ -54,7 +54,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     category: "Systems",
     name: "MEM-OS",
     subtitle: "Persistent project memory for AI coding assistants, served over MCP.",
-    scope: "Developer tooling / Final-year project, team of three",
+    scope: "Developer tooling",
     preview: 4,
     caption: "MCP SERVER + CLI",
     problem:
@@ -76,7 +76,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     category: "AI",
     name: "HYBRID REC",
     subtitle: "Two classic recommenders, mixed per user, with a reason for every suggestion.",
-    scope: "Recommender systems / Course project, team",
+    scope: "Recommender systems",
     preview: 5,
     caption: "FOOD.COM + MOVIELENS",
     problem:
@@ -97,7 +97,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     category: "Systems",
     name: "PARALLEL STUDIO",
     subtitle: "How much faster OpenMP makes each filter, and why one gets slower.",
-    scope: "Parallel computing / Course project, team of three",
+    scope: "Parallel computing",
     preview: 6,
     caption: "C++17 + OPENMP",
     problem:

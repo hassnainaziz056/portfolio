@@ -126,14 +126,6 @@ button:active {
   background: radial-gradient(ellipse, #36533d24, transparent 70%);
   pointer-events: none;
 }
-.portrait-bottom i {
-  width: 5px;
-  height: 5px;
-  background: var(--accent);
-  border-radius: 50%;
-  display: inline-block;
-  box-shadow: 0 0 10px #b7eda84d;
-}
 .hero-intro {
   margin-top: 0;
   font-size: 18px;
@@ -301,28 +293,6 @@ button:active {
   font: 8px monospace;
   letter-spacing: 0.15em;
   color: #bac7bd;
-}
-.portrait-bottom {
-  padding: 16px 20px;
-  background: #111a16;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  font: 9px monospace;
-  color: var(--muted);
-  border-top: 1px solid var(--border);
-}
-.portrait-bottom > span:first-child {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.avatar-note {
-  font-size: 9px;
-  color: var(--muted);
-  margin-top: 14px;
-  text-align: right;
 }
 .hero-foot {
   grid-column: 1/-1;
@@ -669,8 +639,11 @@ button:active {
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
-.toolkit-card,
-.learning-card {
+/* Five cards: the last one fills the rest of its row. */
+.toolkit-grid > :last-child {
+  grid-column: span 2;
+}
+.toolkit-card {
   height: 100%;
   padding: 28px;
   border: 1px solid var(--border);
@@ -700,31 +673,10 @@ button:active {
   letter-spacing: -0.03em;
   margin-bottom: 12px;
 }
-.toolkit-card > p,
-.learning-card p {
+.toolkit-card > p {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.8;
-}
-.learning-card {
-  background: #1c2a1f;
-  border-color: #b7eda820;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-.learning-card h3 {
-  font-size: 32px;
-  font-family: var(--font-grotesk);
-  letter-spacing: -0.04em;
-  line-height: 1.15;
-  margin: 22px 0 16px;
-  color: var(--accent);
-}
-.learning-signature {
-  color: #b7c7b8;
-  margin-top: 25px;
-  font: 11px monospace;
 }
 .about-grid {
   display: grid;
@@ -1132,8 +1084,7 @@ button:active {
   .project-toolbar {
     flex-wrap: wrap;
   }
-  .toolkit-card,
-  .learning-card {
+  .toolkit-card {
     padding: 23px;
   }
   .about-grid {
@@ -1249,8 +1200,7 @@ button:active {
   .toolkit-grid {
     grid-template-columns: 1fr 1fr;
   }
-  .toolkit-card > p,
-  .learning-card p {
+  .toolkit-card > p {
     font-size: 13px;
   }
   .about-grid {
@@ -1337,15 +1287,14 @@ button:active {
   .hero-foot a {
     gap: 8px;
   }
-  .portrait-top,
-  .portrait-bottom {
+  .portrait-top {
     padding-inline: 14px;
-  }
-  .portrait-bottom {
-    font-size: 8px;
   }
   .toolkit-grid {
     grid-template-columns: 1fr;
+  }
+  .toolkit-grid > :last-child {
+    grid-column: auto;
   }
   .toolkit-card {
     padding: 26px;

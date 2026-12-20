@@ -10,7 +10,7 @@ const MIN_DURATION = 4200;
 const MAX_DURATION = 6500;
 const EASE = [0.76, 0, 0.24, 1] as const;
 
-const FIRST_NAME = "Hasnain";
+const FIRST_NAME = "Hassnain";
 const LAST_NAME = "Aziz";
 
 /** Boot log lines; each appears once progress reaches `at`. */

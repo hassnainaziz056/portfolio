@@ -1,8 +1,8 @@
 {
-  "name": "hasnain-portfolio",
+  "name": "hassnain-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Portfolio of Hasnain Aziz",
+  "description": "Portfolio of Hassnain Aziz",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

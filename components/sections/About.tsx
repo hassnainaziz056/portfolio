@@ -21,7 +21,7 @@ export function About() {
       <div className="about-grid">
         <Reveal className="about-story">
           <p className="about-lead">
-            I’m Hasnain, in my final year of Computer Science at FAST NUCES,
+            I’m Hassnain, in my final year of Computer Science at FAST NUCES,
             and most interested in <strong>what happens underneath</strong> an
             application.
           </p>

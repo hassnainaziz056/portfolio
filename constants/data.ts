@@ -13,12 +13,12 @@ import {
 } from "lucide-react";
 
 export const SITE_CONFIG = {
-  name: "Hasnain Aziz",
+  name: "Hassnain Aziz",
   initials: "HA",
   url: "https://hasnainaziz-portfolio.vercel.app",
   role: "Full Stack & AI Developer",
   description:
-    "Hasnain Aziz, a final-year BS Computer Science student at FAST NUCES Karachi. Projects in AI systems, developer tools, recommender systems and parallel computing, including MEM-OS, shared memory for AI coding assistants.",
+    "Hassnain Aziz, a final-year BS Computer Science student at FAST NUCES Karachi. Projects in AI systems, developer tools, recommender systems and parallel computing, including MEM-OS, shared memory for AI coding assistants.",
   email: "hassnainaziz0315@gmail.com",
   githubUrl: "https://github.com/hassnainaziz056",
   linkedinUrl: "https://www.linkedin.com/in/hassnain-aziz-1a1925286/",
@@ -26,7 +26,7 @@ export const SITE_CONFIG = {
   phoneHref: "tel:+923273848626",
   instagramUrl: "https://www.instagram.com/hassnain__aziz/",
   location: "Karachi, Pakistan",
-  resumeUrl: "/Hasnain_Aziz_CV.pdf",
+  resumeUrl: "/Hassnain_Aziz_CV.pdf",
 } as const;
 
 export interface NavLink {

@@ -47,21 +47,6 @@ export function Skills() {
             </Reveal>
           );
         })}
-        <Reveal delay={0.2}>
-          <aside className="learning-card">
-            <span className="eyebrow">CURRENTLY</span>
-            <h3>
-              Finishing
-              <br />
-              MEM-OS.
-            </h3>
-            <p>
-              Next on the list: a blind test set for the secret filter, written
-              by a teammate, so its 40/40 score can be checked properly.
-            </p>
-            <span className="learning-signature">final-year project · FAST NUCES</span>
-          </aside>
-        </Reveal>
       </div>
     </section>
   );

@@ -147,11 +147,16 @@ button:active {
    heading is as tall as the longest phrase; the live copy types in the same cell. */
 .dev-hero h1.typewriter {
   display: grid;
+  white-space: nowrap;
+  container-type: inline-size;
 }
+/* Each phrase stays on one line: the type keeps the heading's size, and only
+   shrinks when the column is too narrow for "Full-stack developer." */
 .dev-hero h1 > .tw-ghost,
 .dev-hero h1 > .tw-live {
   grid-area: 1 / 1;
   color: inherit;
+  font-size: min(1em, 11.3cqw);
 }
 .tw-ghost {
   visibility: hidden;
